@@ -1,0 +1,18 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+opencv-python-headless
+deepface==0.0.75
+pandas
+streamlit
+sqlalchemy
+aiofiles
+geopy
+python-dotenv
+
+# 🔑 Compatibility pins
+numpy==1.23.5
+protobuf==3.19.6
+tensorflow==2.10.0
+keras==2.10.0
